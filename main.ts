@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const prediction =
-  "August 2, 2027: the Moon photobombs the Sun for six minutes straight, so the Sun leaves the group chat and takes daylight with it.";
+  "February 29, 2028: Earth blows out its once-every-four-years birthday candles and accidentally blows out the Sun.";
 
 if (prediction.length < 1 || prediction.length > 200) {
   throw new Error("entry line must be 1-200 characters");
